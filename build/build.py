@@ -6,14 +6,14 @@ Usage: python3 build/build.py DATA_DIR PAGE_FILE OUT_FILE [UPDATED_ISO]
 PAGE_FILE is the dashboard page HTML (the Claude dashboard's files/index.html "text").
 
 DATA_DIR holds sales_weekly.json, sales_daily.json, wages_weekly.json,
-wages_daily.json, gp_monthly.json, wastage.json and staff_wins.json.
+wages_daily.json, gp_monthly.json, wastage.json, wastage_lines.json and staff_wins.json.
 Writes one self-contained (unencrypted) HTML file to OUT_FILE.
 Encrypt it with StatiCrypt before publishing - never commit the plain file.
 """
 import json, os, sys, datetime
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-IDS = ["sales_weekly", "sales_daily", "wages_weekly", "wages_daily", "gp_monthly", "wastage", "staff_wins"]
+IDS = ["sales_weekly", "sales_daily", "wages_weekly", "wages_daily", "gp_monthly", "wastage", "wastage_lines", "staff_wins"]
 
 
 def main():
